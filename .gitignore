@@ -3,3 +3,9 @@ target/
 
 # rustc で直接コンパイルした実行ファイル
 ch01/hello_world/main
+
+# rustfmt のバックアップファイル
+**/*.rs.bk
+
+# macOS
+.DS_Store

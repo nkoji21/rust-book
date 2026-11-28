@@ -1,11 +1,9 @@
 fn main() {
-    let x = 5;
+    println!("Hello, world!");
 
-    let x = x + 1;
-    {
-        let x = x * 2;
-        println!("The value of x in the inner scope is: {x}");
-    }
+    another_function(5);
+}
 
-    println!("The value of x is: {x}");
+fn another_function(x: i32) {
+    println!("Another function.");
 }

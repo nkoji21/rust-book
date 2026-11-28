@@ -19,20 +19,17 @@ const MAX_N: u32 = 93;
 
 fn main() {
     loop {
-
         println!("何番目のフィボナッチ数を求めますか？");
-        
+
         let mut n = String::new();
-        
-        io::stdin()
-        .read_line(&mut n)
-        .expect("Failed to read line");
-        
+
+        io::stdin().read_line(&mut n).expect("Failed to read line");
+
         let n: u32 = match n.trim().parse() {
             Ok(num) => num,
             Err(_) => continue,
         };
-        
+
         if n > MAX_N {
             println!("{MAX_N} 以下で入力してください");
             continue;

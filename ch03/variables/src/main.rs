@@ -1,9 +1,8 @@
 fn main() {
-    println!("Hello, world!");
+    let y = {
+        let x = 3;
+        x + 1
+    };
 
-    another_function(5);
-}
-
-fn another_function(x: i32) {
-    println!("Another function.");
+    println!("The value of y is: {y}");
 }
